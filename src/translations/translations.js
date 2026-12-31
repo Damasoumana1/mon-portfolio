@@ -213,7 +213,15 @@ export const translations = {
             mainProject: "Projet Principal",
             company: "Entreprise",
             location: "Lieu",
-            comingSoon: "À venir"
+            comingSoon: "À venir",
+            filterLabel: "Filtrer les projets par catégorie",
+            categories: {
+                all: "Tous",
+                finance: "IA & Finance",
+                ai: "IA, Langage & Agents",
+                vision: "Vision & IoT",
+                web: "Web & Mobile"
+            }
         },
 
         // Certificates Section
@@ -495,7 +503,15 @@ export const translations = {
             mainProject: "Main Project",
             company: "Company",
             location: "Location",
-            comingSoon: "Coming Soon"
+            comingSoon: "Coming Soon",
+            filterLabel: "Filter projects by category",
+            categories: {
+                all: "All",
+                finance: "AI & Finance",
+                ai: "AI, Language & Agents",
+                vision: "Vision & IoT",
+                web: "Web & Mobile"
+            }
         },
 
         // Certificates Section

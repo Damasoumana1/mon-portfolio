@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#064e3b"/></linearGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#4ade80" stop-opacity="0.28"/><stop offset="1" stop-color="#4ade80" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity="0.05"/></pattern>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <rect width="800" height="450" fill="url(#grid)"/>
+  <circle cx="610" cy="250" r="260" fill="url(#glow)"/>
+  <g font-family="'Segoe UI', Roboto, Arial, sans-serif">
+    <text x="48" y="92" font-size="20" font-weight="700" letter-spacing="2" fill="#4ade80">EXPLAINABLE CREDIT SCORING</text>
+    <text x="46" y="180" font-size="62" font-weight="800" letter-spacing="-1.5" fill="#fff">CrediGuard<tspan fill="#4ade80"> AI</tspan></text>
+    <text x="48" y="224" font-size="25" fill="#cbd5e1">Score, rules, human review</text>
+    <text x="48" y="338" font-size="58" font-weight="800" fill="#fff">0.778</text>
+    <text x="48" y="374" font-size="22" fill="#cbd5e1">AUC-ROC, cross-validated</text>
+  </g>
+  <path d="M500.0 310.0 A120 120 0 0 1 552.9 210.5" fill="none" stroke="#22c55e" stroke-width="30"/>
+  <path d="M560.0 206.1 A120 120 0 0 1 672.6 202.1" fill="none" stroke="#f59e0b" stroke-width="30"/>
+  <path d="M680.0 206.1 A120 120 0 0 1 740.0 310.0" fill="none" stroke="#ef4444" stroke-width="30"/>
+  <path d="M620 310L547.5 253.4" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="620" cy="310" r="14" fill="#fff"/>
+  <g transform="translate(540 372)"><circle r="22" fill="#22c55e" fill-opacity="0.2" stroke="#22c55e" stroke-width="3"/><path d="M-9 0l6 7 12-14" fill="none" stroke="#22c55e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(620 372)"><circle r="22" fill="#f59e0b" fill-opacity="0.2" stroke="#f59e0b" stroke-width="3"/><path d="M0-10v11M0 8v1" fill="none" stroke="#f59e0b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(700 372)"><circle r="22" fill="#ef4444" fill-opacity="0.2" stroke="#ef4444" stroke-width="3"/><path d="M-7-7L7 7M7-7L-7 7" fill="none" stroke="#ef4444" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>

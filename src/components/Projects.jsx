@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import * as motion from 'framer-motion/m';
 import { useInView } from 'react-intersection-observer';
 import Button from './UI/Button';
@@ -5,6 +6,8 @@ import { useLanguage } from '../contexts/LanguageContext';
 import { getTranslation } from '../translations/translations';
 import { projectsData } from '../data/projectsData';
 import { trackProjectView, trackProjectVideoView } from '../utils/analytics';
+
+const CATEGORIES = ['all', 'finance', 'ai', 'vision', 'web'];
 
 // Couverture de repli pour les projets sans capture d'écran
 const ProjectCover = ({ project }) => {
@@ -35,7 +38,11 @@ const Projects = () => {
   const { ref, inView } = useInView({ triggerOnce: true, threshold: 0.3 });
   const { language } = useLanguage();
 
-  const projects = projectsData[language] || projectsData.fr;
+  const [category, setCategory] = useState('all');
+
+  const allProjects = projectsData[language] || projectsData.fr;
+  const inCategory = (key) => allProjects.filter((project) => key === 'all' || project.category === key);
+  const projects = inCategory(category);
 
   return (
     <section id="projects" className="py-20" style={{ backgroundColor: 'var(--bg-secondary)' }}>
@@ -49,6 +56,19 @@ const Projects = () => {
         >
           {getTranslation(language, 'projects.title')}
         </motion.h2>
+        <div role="group" aria-label={getTranslation(language, 'projects.filterLabel')} className="flex flex-wrap justify-center gap-3 mb-10">
+          {CATEGORIES.map((key) => (
+            <button
+              key={key}
+              type="button"
+              aria-pressed={category === key}
+              onClick={() => setCategory(key)}
+              className={`px-4 py-2 rounded-full text-sm font-semibold border border-blue-600 transition-colors ${category === key ? 'bg-blue-600 text-white' : 'hover:bg-blue-500/20'}`}
+            >
+              {getTranslation(language, `projects.categories.${key}`)} ({inCategory(key).length})
+            </button>
+          ))}
+        </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {projects.map((project, index) => (
             <motion.div

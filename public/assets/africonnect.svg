@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#7c2d12"/></linearGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#fbbf24" stop-opacity="0.28"/><stop offset="1" stop-color="#fbbf24" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity="0.05"/></pattern>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <rect width="800" height="450" fill="url(#grid)"/>
+  <circle cx="610" cy="250" r="260" fill="url(#glow)"/>
+  <g font-family="'Segoe UI', Roboto, Arial, sans-serif">
+    <text x="48" y="92" font-size="20" font-weight="700" letter-spacing="2" fill="#fbbf24">FINANCIAL INCLUSION</text>
+    <text x="46" y="180" font-size="62" font-weight="800" letter-spacing="-1.5" fill="#fff">Afri<tspan fill="#fbbf24">Connect</tspan></text>
+    <text x="48" y="224" font-size="25" fill="#cbd5e1">Who has a bank account?</text>
+    <text x="48" y="338" font-size="58" font-weight="800" fill="#fff">0.864</text>
+    <text x="48" y="374" font-size="22" fill="#cbd5e1">AUC, cross-validated</text>
+  </g>
+  <path d="M610 258L515 150" stroke="#fbbf24" stroke-opacity="0.6" stroke-width="3" stroke-dasharray="7 7"/>
+  <g font-family="'Segoe UI', Roboto, Arial, sans-serif"><rect x="453" y="128" width="124" height="44" rx="22" fill="#1c1917" stroke="#fbbf24" stroke-width="2"/><text x="515" y="158" text-anchor="middle" font-size="22" font-weight="600" fill="#fff">Kenya</text></g>
+  <path d="M610 258L705 150" stroke="#fbbf24" stroke-opacity="0.6" stroke-width="3" stroke-dasharray="7 7"/>
+  <g font-family="'Segoe UI', Roboto, Arial, sans-serif"><rect x="643" y="128" width="124" height="44" rx="22" fill="#1c1917" stroke="#fbbf24" stroke-width="2"/><text x="705" y="158" text-anchor="middle" font-size="22" font-weight="600" fill="#fff">Uganda</text></g>
+  <path d="M610 258L515 372" stroke="#fbbf24" stroke-opacity="0.6" stroke-width="3" stroke-dasharray="7 7"/>
+  <g font-family="'Segoe UI', Roboto, Arial, sans-serif"><rect x="453" y="350" width="124" height="44" rx="22" fill="#1c1917" stroke="#fbbf24" stroke-width="2"/><text x="515" y="380" text-anchor="middle" font-size="22" font-weight="600" fill="#fff">Rwanda</text></g>
+  <path d="M610 258L705 372" stroke="#fbbf24" stroke-opacity="0.6" stroke-width="3" stroke-dasharray="7 7"/>
+  <g font-family="'Segoe UI', Roboto, Arial, sans-serif"><rect x="643" y="350" width="124" height="44" rx="22" fill="#1c1917" stroke="#fbbf24" stroke-width="2"/><text x="705" y="380" text-anchor="middle" font-size="22" font-weight="600" fill="#fff">Tanzania</text></g>
+  <circle cx="610" cy="258" r="62" fill="#fbbf24"/>
+  <path d="M610 218l36 22h-72zM580 246h10v28h-10zM605 246h10v28h-10zM630 246h10v28h-10zM574 280h72v10h-72z" fill="#1c1917"/>
+</svg>

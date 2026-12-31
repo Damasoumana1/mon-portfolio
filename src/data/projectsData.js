@@ -2,6 +2,7 @@ export const projectsData = {
     fr: [
         {
             title: 'JobPilot Africa – Serveur IA MCP (Model Context Protocol)',
+            category: 'ai',
             description: 'Serveur MCP open-source propulsé par l\'IA pour le matching intelligent de stages et d\'emplois junior à travers l\'Afrique. Intègre des agents IA autonomes pour l\'analyse automatisée des écarts de compétences (Skill Gap Analysis) et la simulation d\'entretiens d\'embauche personnalisés.',
             technologies: ['Model Context Protocol (MCP)', 'FastMCP', 'Python', 'AI Agents', 'Pydantic', 'LLMs', 'Open Source'],
             image: '/assets/jobpilot.svg',
@@ -12,6 +13,7 @@ export const projectsData = {
         },
         {
             title: 'FlyRank AI – Machine Learning pour le Search & Content Opportunity Scoring',
+            category: 'ai',
             description: 'Projet de stage ML Engineering chez FlyRank AI : Modélisation d\'intentions, embeddings et clustering sémantique sur des données réelles de recherche et analytics. Développement d\'une étude de ranking (Client-held-out study) et d\'un score d\'opportunité de rafraîchissement de contenu pour guider les décisions business.',
             technologies: ['Python', 'Sentence-Transformers', 'Scikit-learn', 'Embeddings & Clustering', 'Intent Modeling', 'Search Analytics', 'Pandas'],
             image: '/assets/flyrank_ml.svg',
@@ -21,7 +23,30 @@ export const projectsData = {
             url: 'https://damasoumana1.github.io/flyrank-ml-internship-july2026/',
         },
         {
+            title: 'CrediGuard AI – Scoring Explicable du Microcrédit',
+            category: 'finance',
+            description: 'Prototype d\'aide à la décision associant score explicable, règles métier, gestion de l\'incertitude, analyse du graphe des garants et supervision humaine. Régression logistique : AUC-ROC de 0,778 sur 1 000 dossiers (validation croisée à 5 plis, répétée 3 fois). Données historiques allemandes : modèle non validé pour un usage réel dans l\'UMOA.',
+            technologies: ['Python', 'Scikit-learn', 'FastAPI', 'Explainable AI', 'Credit Scoring', 'Graph Analysis', 'Human-in-the-loop'],
+            image: '/assets/crediguard.svg',
+            company: 'Prototype expérimental (août – déc. 2026)',
+            location: 'Burkina Faso',
+            featured: true,
+            url: 'https://github.com/Damasoumana1/crediguard-ai',
+        },
+        {
+            title: 'KɔlɔsiPay – Surveillance des Paiements Numériques',
+            category: 'finance',
+            description: 'Prototype de recherche sur la fraude et le blanchiment, comparant cinq méthodes de détection avec validation temporelle et contrôle des fuites de données. PR-AUC de 0,373 sur PaySim et 0,799 sur BankSim ; sur IBM AML, l\'analyse de graphes la fait passer de 0,082 à 0,362. Données entièrement synthétiques.',
+            technologies: ['Python', 'Scikit-learn', 'DuckDB', 'NetworkX', 'Fraud Detection', 'AML', 'Graph Analysis'],
+            image: '/assets/kolosipay.svg',
+            company: 'Prototype de recherche en cours (2026)',
+            location: 'Burkina Faso / UEMOA',
+            featured: true,
+            url: 'https://github.com/Damasoumana1/kolosipay',
+        },
+        {
             title: 'LandGuard Neuro-Symbolic AI',
+            category: 'ai',
             description: 'Projet de Master : Système hybride de régulation foncière combinant Logique de Description (DL), SWI-Prolog, ProbLog et réseaux de neurones (PyTorch). Détection de fraudes et génération de justifications (XAI) via une interface Streamlit.',
             technologies: ['Python', 'PyTorch', 'SWI-Prolog', 'ProbLog', 'DeepProbLog', 'Streamlit', 'Neuro-Symbolic AI', 'XAI'],
             image: null,
@@ -32,6 +57,7 @@ export const projectsData = {
         },
         {
             title: 'FasoProf AI – Tuteur IA Multilingue pour les Langues Africaines',
+            category: 'ai',
             description: 'Projet de Master : Conception et développement d\'une plateforme éducative basée sur l\'IA (Français, Mooré, Dioula, Anglais). Architecture d\'un pipeline IA multilingue (Whisper, NLLB-200, Llama 3.1, TTS) et fine-tuning de Whisper Small pour la reconnaissance vocale (ASR) en Mooré.',
             technologies: ['Python', 'PyTorch', 'Hugging Face', 'Whisper', 'NLLB-200', 'Llama 3.1', 'FastAPI', 'PostgreSQL', 'React Native', 'NLP', 'ASR'],
             image: null,
@@ -42,6 +68,7 @@ export const projectsData = {
         },
         {
             title: 'Hugging Face Collection : AI pour Langues Africaines (Mooré & Dioula)',
+            category: 'ai',
             description: 'Création et publication de modèles open-source d\'IA vocale (STT & TTS) pour les langues peu dotées. La collection comprend 4 modèles : fine-tuning de Whisper (Tiny/Small) pour la reconnaissance vocale et modèles VITS pour la synthèse vocale en Mooré et Dioula.',
             technologies: ['PyTorch', 'Hugging Face', 'Whisper ASR', 'VITS TTS', 'Open Source', 'NLP'],
             image: null,
@@ -52,6 +79,7 @@ export const projectsData = {
         },
         {
             title: 'Scoinvestigator AI – Scientific Co-Investigator',
+            category: 'ai',
             description: 'Agent IA autonome basé sur RAG et LLM Reasoning conçu pour l\'analyse profonde de publications scientifiques, la détection de contradictions méthodologiques et la génération de protocoles expérimentaux. Projet fondateur initié lors du hackathon MBZUAI.',
             technologies: ['NLP', 'LLM Reasoning', 'Agentic AI', 'RAG', 'Python', 'K2 Think V2'],
             image: null,
@@ -62,6 +90,7 @@ export const projectsData = {
         },
         {
             title: 'Plateforme de Crowdfunding Leydi (Silma SAS)',
+            category: 'finance',
             description: 'Développement Full Stack d\'une plateforme Fintech sécurisée : Authentification MFA/JWT, RBAC complet, intégration de paiements multi-opérateurs (LigdiCash, Orange/Moov Money, Wave) et messagerie temps réel via Socket.io.',
             technologies: ['Node.js', 'React', 'Fintech', 'Payment Gateway', 'Socket.io', 'MFA / JWT', 'RBAC'],
             image: null,
@@ -71,7 +100,18 @@ export const projectsData = {
             url: '',
         },
         {
+            title: 'AfriConnect – Prédiction de l\'Inclusion Financière',
+            category: 'finance',
+            description: 'Modèle de classification prédisant la détention d\'un compte bancaire au Kenya, au Rwanda, en Tanzanie et en Ouganda à partir de données socio-économiques. AUC de 0,864 et MAE de 0,111 en validation croisée (hors classement Zindi). Projet de 2025, notebooks reconstruits en décembre 2026.',
+            technologies: ['Python', 'Scikit-learn', 'Gradient Boosting', 'Random Forest', 'Classification', 'Data Science'],
+            image: '/assets/africonnect.svg',
+            company: 'FORCE-N Sénégal / Zindi (juil. – août 2025)',
+            location: 'Afrique de l\'Est / Remote',
+            url: 'https://github.com/Damasoumana1/Challenge_force_n_zindi',
+        },
+        {
             title: 'Application Mobile Intelligente - Détection Automatique de Maladies d\'Oignons',
+            category: 'vision',
             description: 'Application mobile intelligente pour la détection automatique de maladies d\'oignons utilisant la vision par ordinateur et le modèle YOLOv10x. Projet de thèse de licence.',
             technologies: ['Flutter', 'Computer Vision', 'YOLOv10x', 'AI/ML', 'Mobile Development'],
             image: '/assets/onion_crop.png',
@@ -83,6 +123,7 @@ export const projectsData = {
         },
         {
             title: 'AgriSens – Système d’Irrigation Intelligent par Goutte-à-Goutte',
+            category: 'vision',
             description: 'Projet finaliste du Hackathon APESI 2025. Conception d\'un système IoT pour l\'optimisation des cultures maraîchères utilisant ESP8266, capteurs (humidité/pH/NPK) et une application de visualisation distante.',
             technologies: ['IoT', 'ESP8266', 'Blynk', 'Flutter', 'Node.js', 'MongoDB', 'React.js'],
             image: '/assets/agrisens.webp',
@@ -93,6 +134,7 @@ export const projectsData = {
         },
         {
             title: 'Détection Faciale et Classification du Genre',
+            category: 'vision',
             description: 'Développement d\'un système de vision par ordinateur pour la détection humaine et la reconnaissance du genre en temps réel à l\'aide d\'architectures CNN et OpenCV.',
             technologies: ['Computer Vision', 'CNN', 'OpenCV', 'Python', 'Deep Learning'],
             image: '/assets/face_detection.webp',
@@ -103,6 +145,7 @@ export const projectsData = {
         },
         {
             title: 'Poubelle Connectée Intelligente (IoT)',
+            category: 'vision',
             description: 'Solution de gestion des déchets utilisant des capteurs IoT pour le monitoring du niveau de remplissage en temps réel. Inclut l\'ouverture sans contact et des alertes Telegram instantanées.',
             technologies: ['IoT', 'Arduino', 'Sensors', 'Telegram API', 'Automation'],
             image: '/assets/smart_bin.webp',
@@ -112,6 +155,7 @@ export const projectsData = {
         },
         {
             title: 'Modèle IA de Prédiction du Mot Suivant',
+            category: 'ai',
             description: 'Modèle d\'intelligence artificielle utilisant LSTM et TensorFlow pour prédire le mot suivant dans une phrase. Entraîné sur un dataset de messages SMS avec tokenisation et séquences temporelles.',
             technologies: ['Python', 'TensorFlow', 'LSTM', 'NLP', 'Machine Learning', 'Keras'],
             image: '/assets/next_word_ai.webp',
@@ -121,6 +165,7 @@ export const projectsData = {
         },
         {
             title: 'Frontend Deep Learning - Segmentation d\'Images Médicales',
+            category: 'vision',
             description: 'Développement du frontend pour un modèle de deep learning de segmentation d\'images médicales de lésions de cancer du col de l\'utérus dans le programme FTL.',
             technologies: ['React.js', 'Deep Learning', 'Medical Imaging', 'Computer Vision'],
             image: '/assets/Neuronext.webp',
@@ -130,6 +175,7 @@ export const projectsData = {
         },
         {
             title: 'Site Web Fédération Burkinabé de Football',
+            category: 'web',
             description: 'Développement du site web de la Fédération Burkinabé de Football en équipe avec WordPress.',
             technologies: ['WordPress', 'PHP', 'Web Development', 'CMS'],
             image: '/assets/FBF.jpg',
@@ -139,6 +185,7 @@ export const projectsData = {
         },
         {
             title: 'Backend Bimades Web App avec Chatbot',
+            category: 'web',
             description: 'Développement du backend de l\'application web Bimades incluant un chatbot intelligent.',
             technologies: ['Node.js', 'API Development', 'Chatbot', 'Database'],
             image: '/assets/Bimades.jpg',
@@ -148,6 +195,7 @@ export const projectsData = {
         },
         {
             title: 'Interface Admin Silmas SAS',
+            category: 'web',
             description: 'Développement du frontend admin pour le site web Silmas SAS avec React.js et Tailwind CSS.',
             technologies: ['React.js', 'Tailwind CSS', 'Node.js'],
             image: '/assets/silma.png',
@@ -157,6 +205,7 @@ export const projectsData = {
         },
         {
             title: 'Application Mobile de Transfert de Données Locales',
+            category: 'web',
             description: 'Développement d\'une application mobile en Python pour le transfert de données locales chez Yaangre Tech.',
             technologies: ['Python', 'Mobile Development', 'Data Transfer'],
             image: '/assets/local_transfert.webp',
@@ -166,6 +215,7 @@ export const projectsData = {
         },
         {
             title: 'Application d\'Apprentissage des Verbes Irréguliers Anglais',
+            category: 'web',
             description: 'Application mobile Flutter pour l\'apprentissage des verbes irréguliers en anglais.',
             technologies: ['Flutter', 'Dart', 'Mobile Development'],
             image: '/assets/irregular_verb.webp',
@@ -175,6 +225,7 @@ export const projectsData = {
         },
         {
             title: 'Modèle d\'Analyse de Sentiments',
+            category: 'ai',
             description: 'Développement d\'un modèle d\'analyse de sentiments pour l\'analyse de texte.',
             technologies: ['Python', 'Machine Learning', 'NLP', 'Scikit-learn'],
             image: '/assets/sentiment_a.webp',
@@ -187,6 +238,7 @@ export const projectsData = {
     en: [
         {
             title: 'JobPilot Africa – AI-Powered MCP Server',
+            category: 'ai',
             description: 'Open-source AI-powered Model Context Protocol (MCP) server for internship and early-career job matching across Africa. Integrates autonomous AI agents for automated skill gap analysis, CV optimization, and interactive interview coaching.',
             technologies: ['Model Context Protocol (MCP)', 'FastMCP', 'Python', 'AI Agents', 'Pydantic', 'LLMs', 'Open Source'],
             image: '/assets/jobpilot.svg',
@@ -197,6 +249,7 @@ export const projectsData = {
         },
         {
             title: 'FlyRank AI – Search Performance & Content Opportunity Scoring (ML Capstone)',
+            category: 'ai',
             description: 'Machine Learning Engineering Internship Capstone at FlyRank AI: Applied ML on real-world search and analytics data. Leveraged sentence-transformers, embeddings, clustering, and intent modeling to build a client-held-out ranking study and content opportunity scoring pipeline for data-driven decisions.',
             technologies: ['Python', 'Sentence-Transformers', 'Scikit-learn', 'Embeddings & Clustering', 'Intent Modeling', 'Search Analytics', 'Pandas'],
             image: '/assets/flyrank_ml.svg',
@@ -206,7 +259,30 @@ export const projectsData = {
             url: 'https://damasoumana1.github.io/flyrank-ml-internship-july2026/',
         },
         {
+            title: 'CrediGuard AI – Explainable Microcredit Scoring',
+            category: 'finance',
+            description: 'Decision-support prototype combining an explainable score, business rules, uncertainty handling, guarantor graph analysis, and human oversight. Logistic regression: 0.778 AUC-ROC on 1,000 applications (5-fold cross-validation, repeated 3 times). Historical German data: the model is not validated for real-world use in the WAEMU region.',
+            technologies: ['Python', 'Scikit-learn', 'FastAPI', 'Explainable AI', 'Credit Scoring', 'Graph Analysis', 'Human-in-the-loop'],
+            image: '/assets/crediguard.svg',
+            company: 'Experimental Prototype (Aug – Dec 2026)',
+            location: 'Burkina Faso',
+            featured: true,
+            url: 'https://github.com/Damasoumana1/crediguard-ai',
+        },
+        {
+            title: 'KɔlɔsiPay – Digital Payment Monitoring',
+            category: 'finance',
+            description: 'Research prototype on fraud and money laundering, comparing five detection methods with temporal validation and data leakage checks. PR-AUC of 0.373 on PaySim and 0.799 on BankSim; on IBM AML, graph analysis raises it from 0.082 to 0.362. All data is synthetic.',
+            technologies: ['Python', 'Scikit-learn', 'DuckDB', 'NetworkX', 'Fraud Detection', 'AML', 'Graph Analysis'],
+            image: '/assets/kolosipay.svg',
+            company: 'Ongoing Research Prototype (2026)',
+            location: 'Burkina Faso / WAEMU',
+            featured: true,
+            url: 'https://github.com/Damasoumana1/kolosipay',
+        },
+        {
             title: 'LandGuard Neuro-Symbolic AI',
+            category: 'ai',
             description: 'Master Project: Innovative hybrid land regulation system combining Description Logic (DL), SWI-Prolog, ProbLog, and neural networks (PyTorch). Detects fraud and generates logical justifications (XAI) via a Streamlit dashboard.',
             technologies: ['Python', 'PyTorch', 'SWI-Prolog', 'ProbLog', 'DeepProbLog', 'Streamlit', 'Neuro-Symbolic AI', 'XAI'],
             image: null,
@@ -217,6 +293,7 @@ export const projectsData = {
         },
         {
             title: 'FasoProf AI – Multilingual AI Tutor for African Languages',
+            category: 'ai',
             description: 'Master Project: Designed and developed an AI-powered educational platform supporting French, Mooré, Dioula, and English. Architected a multilingual AI pipeline (Whisper, NLLB-200, Llama 3.1, TTS) and fine-tuned OpenAI Whisper Small for Mooré Automatic Speech Recognition (ASR).',
             technologies: ['Python', 'PyTorch', 'Hugging Face', 'Whisper', 'NLLB-200', 'Llama 3.1', 'FastAPI', 'PostgreSQL', 'React Native', 'NLP', 'ASR'],
             image: null,
@@ -227,6 +304,7 @@ export const projectsData = {
         },
         {
             title: 'Hugging Face Collection: African Language AI (Mooré & Dioula)',
+            category: 'ai',
             description: 'Created and published an open-source collection of Speech-to-Text (STT) and Text-to-Speech (TTS) models for underrepresented African languages. The collection features 4 models: fine-tuned Whisper (Tiny/Small) for ASR and VITS models for speech synthesis in Mooré and Dioula.',
             technologies: ['PyTorch', 'Hugging Face', 'Whisper ASR', 'VITS TTS', 'Open Source', 'NLP'],
             image: null,
@@ -237,6 +315,7 @@ export const projectsData = {
         },
         {
             title: 'Scoinvestigator AI – Scientific Co-Investigator',
+            category: 'ai',
             description: 'Autonomous AI agent powered by RAG and LLM Reasoning designed for deep multi-paper reasoning, detecting methodological contradictions, and generating resource-aware experimental designs. Founding project initiated during the MBZUAI Hackathon.',
             technologies: ['NLP', 'LLM Reasoning', 'Agentic AI', 'RAG', 'Python', 'K2 Think V2'],
             image: null,
@@ -247,6 +326,7 @@ export const projectsData = {
         },
         {
             title: 'Leydi Crowdfunding Platform (Silma SAS)',
+            category: 'finance',
             description: 'Full Stack development of a secure Fintech platform: MFA/JWT Authentication, full RBAC, multi-operator payment integration (LigdiCash, Orange/Moov Money, Wave), and real-time messaging via Socket.io.',
             technologies: ['Node.js', 'React', 'Fintech', 'Payment Gateway', 'Socket.io', 'MFA / JWT', 'RBAC'],
             image: null,
@@ -256,7 +336,18 @@ export const projectsData = {
             url: '',
         },
         {
+            title: 'AfriConnect – Financial Inclusion Prediction',
+            category: 'finance',
+            description: 'Classification model predicting bank account ownership in Kenya, Rwanda, Tanzania, and Uganda from socio-economic data. 0.864 AUC and 0.111 MAE in cross-validation (not the Zindi leaderboard). 2025 project, notebooks rebuilt in December 2026.',
+            technologies: ['Python', 'Scikit-learn', 'Gradient Boosting', 'Random Forest', 'Classification', 'Data Science'],
+            image: '/assets/africonnect.svg',
+            company: 'FORCE-N Senegal / Zindi (Jul – Aug 2025)',
+            location: 'East Africa / Remote',
+            url: 'https://github.com/Damasoumana1/Challenge_force_n_zindi',
+        },
+        {
             title: 'Smart Mobile Application - Automatic Onion Disease Detection',
+            category: 'vision',
             description: 'Intelligent mobile application for automatic onion disease detection using computer vision and YOLOv10x model. Bachelor\'s thesis project.',
             technologies: ['Flutter', 'Computer Vision', 'YOLOv10x', 'AI/ML', 'Mobile Development'],
             image: '/assets/onion_crop.png',
@@ -268,6 +359,7 @@ export const projectsData = {
         },
         {
             title: 'AgriSens – Smart IoT Drip Irrigation System',
+            category: 'vision',
             description: 'Finalist project of the APESI Hackathon 2025. Design of an IoT system for crop optimization using ESP8266, soil/pH/NPK sensors, and a remote visualization mobile/web app.',
             technologies: ['IoT', 'ESP8266', 'Blynk', 'Flutter', 'Node.js', 'MongoDB', 'React.js'],
             image: '/assets/agrisens.webp',
@@ -278,6 +370,7 @@ export const projectsData = {
         },
         {
             title: 'Face Detection & Gender Classification',
+            category: 'vision',
             description: 'Developed a Computer Vision system for real-time human detection and gender recognition (Male/Female) using CNN architectures and OpenCV.',
             technologies: ['Computer Vision', 'CNN', 'OpenCV', 'Python', 'Deep Learning'],
             image: '/assets/face_detection.webp',
@@ -288,6 +381,7 @@ export const projectsData = {
         },
         {
             title: 'Smart IoT Waste Bin',
+            category: 'vision',
             description: 'Connected waste bin solution using IoT sensors for real-time fill-level monitoring. Features contactless lid opening and instant Telegram alerts.',
             technologies: ['IoT', 'Arduino', 'Sensors', 'Telegram API', 'Automation'],
             image: '/assets/smart_bin.webp',
@@ -297,6 +391,7 @@ export const projectsData = {
         },
         {
             title: 'AI Next Word Prediction Model',
+            category: 'ai',
             description: 'Artificial intelligence model using LSTM and TensorFlow to predict the next word in a sentence. Trained on SMS dataset with tokenization and temporal sequences.',
             technologies: ['Python', 'TensorFlow', 'LSTM', 'NLP', 'Machine Learning', 'Keras'],
             image: '/assets/next_word_ai.webp',
@@ -306,6 +401,7 @@ export const projectsData = {
         },
         {
             title: 'Deep Learning Frontend - Medical Image Segmentation',
+            category: 'vision',
             description: 'Frontend development for a deep learning model for medical image segmentation of cervical cancer lesions in the FTL program.',
             technologies: ['React.js', 'Deep Learning', 'Medical Imaging', 'Computer Vision'],
             image: '/assets/Neuronext.webp',
@@ -315,6 +411,7 @@ export const projectsData = {
         },
         {
             title: 'Burkina Faso Football Federation Website',
+            category: 'web',
             description: 'Team development of the Burkina Faso Football Federation website using WordPress.',
             technologies: ['WordPress', 'PHP', 'Web Development', 'CMS'],
             image: '/assets/FBF.jpg',
@@ -324,6 +421,7 @@ export const projectsData = {
         },
         {
             title: 'Bimades Web App Backend with Chatbot',
+            category: 'web',
             description: 'Backend development for Bimades web application including an intelligent chatbot.',
             technologies: ['Node.js', 'API Development', 'Chatbot', 'Database'],
             image: '/assets/Bimades.jpg',
@@ -333,6 +431,7 @@ export const projectsData = {
         },
         {
             title: 'Silmas SAS Admin Interface',
+            category: 'web',
             description: 'Development of the admin frontend for Silmas SAS website using React.js and Tailwind CSS.',
             technologies: ['React.js', 'Tailwind CSS', 'Node.js'],
             image: '/assets/silma.png',
@@ -342,6 +441,7 @@ export const projectsData = {
         },
         {
             title: 'Local Data Transfer Mobile Application',
+            category: 'web',
             description: 'Development of a Python mobile application for local data transfer at Yaangre Tech.',
             technologies: ['Python', 'Mobile Development', 'Data Transfer'],
             image: '/assets/local_transfert.webp',
@@ -351,6 +451,7 @@ export const projectsData = {
         },
         {
             title: 'English Irregular Verbs Learning Application',
+            category: 'web',
             description: 'Flutter mobile application for learning English irregular verbs.',
             technologies: ['Flutter', 'Dart', 'Mobile Development'],
             image: '/assets/irregular_verb.webp',
@@ -360,6 +461,7 @@ export const projectsData = {
         },
         {
             title: 'Sentiment Analysis Model',
+            category: 'ai',
             description: 'Development of a sentiment analysis model for text analysis.',
             technologies: ['Python', 'Machine Learning', 'NLP', 'Scikit-learn'],
             image: '/assets/sentiment_a.webp',
