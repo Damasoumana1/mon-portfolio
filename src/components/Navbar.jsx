@@ -11,6 +11,7 @@ const Navbar = () => {
 
   const navItems = [
     { key: 'about', section: 'about' },
+    { key: 'experience', section: 'experience' },
     { key: 'formation', section: 'formation' },
     { key: 'skills', section: 'skills' },
     { key: 'projects', section: 'projects' },
@@ -34,7 +35,7 @@ const Navbar = () => {
           >
             <span className="text-2xl font-bold text-accent">Soumana</span>
           </motion.div>
-          <div className="hidden md:flex items-center space-x-6">
+          <div className="hidden lg:flex items-center space-x-6">
             {navItems.map((item) => (
               <a
                 key={item.key}
@@ -47,11 +48,11 @@ const Navbar = () => {
               </a>
             ))}
           </div>
-          <div className="hidden md:flex items-center space-x-4">
+          <div className="hidden lg:flex items-center space-x-4">
             <LanguageSelector />
             <ThemeToggle />
           </div>
-          <div className="md:hidden flex items-center space-x-2">
+          <div className="lg:hidden flex items-center space-x-2">
             <LanguageSelector />
             <ThemeToggle />
             <button
@@ -78,7 +79,7 @@ const Navbar = () => {
           initial={{ opacity: 0, height: 0 }}
           animate={{ opacity: 1, height: 'auto' }}
           transition={{ duration: 0.3 }}
-          className="md:hidden" style={{ backgroundColor: 'var(--bg-secondary)' }}
+          className="lg:hidden" style={{ backgroundColor: 'var(--bg-secondary)' }}
         >
           <div className="px-2 pt-2 pb-3 space-y-1 sm:px-3">
             {navItems.map((item) => (

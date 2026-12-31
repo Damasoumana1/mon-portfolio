@@ -13,6 +13,7 @@ export const translations = {
         nav: {
             home: "Accueil",
             about: "À Propos",
+            experience: "Expérience",
             formation: "Formation",
             skills: "Compétences",
             projects: "Projets",
@@ -198,7 +199,9 @@ export const translations = {
         // Experience Section
         experience: {
             title: "Mon Expérience",
-            present: "Présent",
+            work: "Parcours professionnel",
+            community: "Engagements & communauté",
+            present: "Aujourd'hui",
             months: {
                 jan: "Jan", feb: "Fév", mar: "Mar", apr: "Avr", may: "Mai", jun: "Juin",
                 jul: "Juil", aug: "Août", sep: "Sep", oct: "Oct", nov: "Nov", dec: "Déc"
@@ -303,6 +306,7 @@ export const translations = {
         nav: {
             home: "Home",
             about: "About",
+            experience: "Experience",
             formation: "Education",
             skills: "Skills",
             projects: "Projects",
@@ -488,6 +492,8 @@ export const translations = {
         // Experience Section
         experience: {
             title: "My Experience",
+            work: "Professional experience",
+            community: "Community & leadership",
             present: "Present",
             months: {
                 jan: "Jan", feb: "Feb", mar: "Mar", apr: "Apr", may: "May", jun: "Jun",

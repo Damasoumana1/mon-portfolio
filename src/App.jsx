@@ -12,6 +12,7 @@ import { getTranslation } from './translations/translations';
 
 // Lazy load heavy components for better performance
 const About = lazy(() => import('./components/About'));
+const Experience = lazy(() => import('./components/Experience'));
 const Formation = lazy(() => import('./components/Formation'));
 const Certificates = lazy(() => import('./components/Certificates'));
 const Skills = lazy(() => import('./components/Skills'));
@@ -61,6 +62,7 @@ function AppContent() {
         <Hero />
         <Suspense fallback={<LoadingFallback />}>
           <About />
+          <Experience />
           <Formation />
           <Skills />
           <Projects />
