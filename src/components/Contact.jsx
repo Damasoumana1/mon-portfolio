@@ -1,6 +1,7 @@
 import * as motion from 'framer-motion/m';
 import { useInView } from 'react-intersection-observer';
 import Button from './UI/Button.jsx';
+import Consultation from './Consultation.jsx';
 import { useState } from 'react';
 import emailjs from '@emailjs/browser';
 import { useLanguage } from '../contexts/LanguageContext';
@@ -76,6 +77,7 @@ const Contact = () => {
         >
           {getTranslation(language, 'contact.title')}
         </motion.h2>
+        <Consultation />
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
           <motion.div
             ref={infoRef}
@@ -229,8 +231,7 @@ const Contact = () => {
                   <svg className="w-5 h-5 text-accent absolute left-3" fill="currentColor" viewBox="0 0 24 24">
                     <path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H6l-2 2V4h16v12zM7 9h10v2H7V9zm0 4h10v2H7v-2z" />
                   </svg>
-                  <input
-                    type="text"
+                  <select
                     id="subject"
                     name="subject"
                     value={formData.subject}
@@ -238,8 +239,12 @@ const Contact = () => {
                     required
                     className="w-full pl-10 pr-4 py-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all border border-blue-500/20"
                     style={{ backgroundColor: 'var(--bg-primary)', color: 'var(--text-primary)' }}
-                    placeholder={getTranslation(language, 'contact.subjectPlaceholder')}
-                  />
+                  >
+                    <option value="" disabled>{getTranslation(language, 'contact.subjectPlaceholder')}</option>
+                    {getTranslation(language, 'contact.subjectOptions').map((option) => (
+                      <option key={option} value={option}>{option}</option>
+                    ))}
+                  </select>
                 </div>
               </div>
               <div className="relative">

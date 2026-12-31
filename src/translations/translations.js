@@ -34,6 +34,7 @@ export const translations = {
             description: "Ingénieur en Intelligence Artificielle & Développeur Logiciel, Ambassadeur officiel de la Fondation PyTorch et Fondateur de Scoinvestigator AI. Spécialisé en Vision par Ordinateur, Traitement du Langage Naturel (NLP) et Edge AI pour concevoir des technologies intelligentes à fort impact.",
             downloadCV: "Télécharger CV",
             contactMe: "Me Contacter",
+            bookConsultation: "Réserver une consultation",
             welcomeMessage: "Bienvenue sur mon portfolio ! Découvrez mes recherches, mes modèles open-source et mes réalisations logicielles.",
             pageTitle: "Soumana DAMA — AI/ML Engineer & Software Developer | PyTorch Ambassador"
         },
@@ -251,6 +252,15 @@ export const translations = {
         },
 
         // Contact Section
+        consultation: {
+            title: "Besoin d'un conseil en IA ?",
+            description: "Une heure en ligne pour faire avancer votre projet : choix de la solution, données, modèles, vision par ordinateur, NLP ou déploiement.",
+            terms: "Consultation payante • 1 h • Tarif sur demande",
+            whatsapp: "Réserver sur WhatsApp",
+            calendly: "Choisir un créneau",
+            whatsappMessage: "Bonjour Soumana, je souhaite réserver une consultation en IA. Mon besoin : ",
+        },
+
         contact: {
             title: "Me Contacter",
             contactInfo: "Informations de Contact",
@@ -263,7 +273,8 @@ export const translations = {
             emailPlaceholder: "Votre Email",
             subject: "Sujet",
             subjectRequired: "Sujet *",
-            subjectPlaceholder: "Sujet du message",
+            subjectPlaceholder: "Choisissez un objet",
+            subjectOptions: ["Consultation IA", "Projet", "Recrutement", "Autre"],
             message: "Message",
             messageRequired: "Message *",
             messagePlaceholder: "Votre Message",
@@ -327,6 +338,7 @@ export const translations = {
             description: "AI/ML Engineer & Software Developer, PyTorch Foundation Ambassador, and Founder of Scoinvestigator AI. Specialized in Computer Vision, Natural Language Processing (NLP), and Edge AI to engineer cutting-edge intelligent systems with high real-world impact.",
             downloadCV: "Download CV",
             contactMe: "Contact Me",
+            bookConsultation: "Book a consultation",
             welcomeMessage: "Welcome to my portfolio! Explore my research, open-source models, and software engineering projects.",
             pageTitle: "Soumana DAMA — AI/ML Engineer & Software Developer | PyTorch Ambassador"
         },
@@ -544,6 +556,15 @@ export const translations = {
         },
 
         // Contact Section
+        consultation: {
+            title: "Need AI advice?",
+            description: "One hour online to move your project forward: choosing a solution, data, models, computer vision, NLP, or deployment.",
+            terms: "Paid consultation • 1 hour • Rates on request",
+            whatsapp: "Book on WhatsApp",
+            calendly: "Pick a time slot",
+            whatsappMessage: "Hello Soumana, I would like to book an AI consultation. My need: ",
+        },
+
         contact: {
             title: "Contact Me",
             contactInfo: "Contact Information",
@@ -556,7 +577,8 @@ export const translations = {
             emailPlaceholder: "Your Email",
             subject: "Subject",
             subjectRequired: "Subject *",
-            subjectPlaceholder: "Message subject",
+            subjectPlaceholder: "Choose a subject",
+            subjectOptions: ["AI consultation", "Project", "Recruitment", "Other"],
             message: "Message",
             messageRequired: "Message *",
             messagePlaceholder: "Your Message",

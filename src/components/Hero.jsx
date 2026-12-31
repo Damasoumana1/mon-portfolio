@@ -87,6 +87,13 @@ const Hero = () => {
                 {getTranslation(language, 'hero.downloadCV')}
               </Button>
             </div>
+            <Button
+              href="#consultation"
+              variant="secondary"
+              className="w-full mt-4 border border-blue-500/40"
+            >
+              {getTranslation(language, 'hero.bookConsultation')}
+            </Button>
           </div>
           {/* Colonne de droite : Image */}
           <div
