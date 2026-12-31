@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#4c1d95"/></linearGradient>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity="0.05"/></pattern></defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <rect width="800" height="450" fill="url(#grid)"/>
+  <g fill="#fff"><path d="M613 200l72 30-72 30-72-30z"/><path d="M575 252v22c0 10 17 18 38 18s38-8 38-18v-22l-38 16z" fill="#c4b5fd"/><path d="M680 232v36" stroke="#fbbf24" stroke-width="5" stroke-linecap="round"/><circle cx="680" cy="274" r="7" fill="#fbbf24"/></g>
+  <g stroke="#c4b5fd" stroke-width="6" stroke-linecap="round"><path d="M577 307v10"/><path d="M589 302v20"/><path d="M601 296v32"/><path d="M613 303v18"/><path d="M625 298v28"/><path d="M637 305v14"/><path d="M649 308v8"/></g>
+  <g font-family="'Segoe UI', Roboto, Arial, sans-serif">
+    <path d="M538 174l22 18v-18z" fill="#60a5fa"/><rect x="454" y="125" width="132" height="50" rx="16" fill="#60a5fa"/><text x="520" y="158" text-anchor="middle" font-size="23" font-weight="700" fill="#0b1220">Français</text>
+    <path d="M688 174l-22 18v-18z" fill="#f472b6"/><rect x="640" y="125" width="132" height="50" rx="16" fill="#f472b6"/><text x="706" y="158" text-anchor="middle" font-size="23" font-weight="700" fill="#0b1220">Mooré</text>
+    <path d="M538 342l22 -18v18z" fill="#34d399"/><rect x="454" y="341" width="132" height="50" rx="16" fill="#34d399"/><text x="520" y="374" text-anchor="middle" font-size="23" font-weight="700" fill="#0b1220">Dioula</text>
+    <path d="M688 342l-22 -18v18z" fill="#fbbf24"/><rect x="640" y="341" width="132" height="50" rx="16" fill="#fbbf24"/><text x="706" y="374" text-anchor="middle" font-size="23" font-weight="700" fill="#0b1220">English</text>
+    <text x="48" y="92" font-size="20" font-weight="700" letter-spacing="2" fill="#c4b5fd">MULTILINGUAL AI TUTOR</text>
+    <text x="46" y="180" font-size="62" font-weight="800" letter-spacing="-1.5" fill="#fff">FasoProf<tspan fill="#c4b5fd"> AI</tspan></text>
+    <text x="48" y="224" font-size="25" fill="#cbd5e1">Learn by voice, in your language</text>
+    <text x="48" y="338" font-size="54" font-weight="800" fill="#fff">4 languages</text>
+    <text x="48" y="374" font-size="22" fill="#cbd5e1">Whisper + NLLB-200 + Llama 3.1</text>
+  </g>
+</svg>
