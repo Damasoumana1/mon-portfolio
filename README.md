@@ -29,8 +29,12 @@ Bienvenue sur le dépôt de mon portfolio professionnel. Ce projet est une vitri
 - **Collection Hugging Face (Mooré & Dioula)** : Modèles open-source STT (Whisper) et TTS (VITS) pour les langues africaines peu dotées.
 - **LandGuard Neuro-Symbolic AI** : Système hybride de régulation foncière combinant logique symbolique (Prolog/ProbLog) et réseaux de neurones (PyTorch).
 - **FasoProf AI** : Plateforme d'apprentissage multilingue propulsée par un pipeline vocal complet (Whisper, NLLB-200, Llama 3.1).
+- **[CrediGuard AI](https://github.com/Damasoumana1/crediguard-ai)** : Prototype de scoring explicable du microcrédit, avec règles métier, graphe des garants et supervision humaine (AUC-ROC de 0,778 en validation croisée ; données historiques allemandes, non validé pour un usage réel dans l'UMOA).
+- **[KɔlɔsiPay](https://github.com/Damasoumana1/kolosipay)** : Prototype de recherche sur la fraude et le blanchiment dans les paiements numériques, comparant cinq méthodes de détection avec validation temporelle et analyse de graphes (données synthétiques).
+- **[AfriConnect](https://github.com/Damasoumana1/Challenge_force_n_zindi)** : Prédiction de la détention d'un compte bancaire dans quatre pays d'Afrique de l'Est (AUC de 0,864 en validation croisée).
 - **OnionScan** : Détection intelligente de maladies d'oignons par drone/smartphone via YOLOv10-X.
 - **Plateforme Leydi (Silma SAS)** : Plateforme Fintech robuste de crowdfunding avec paiements multi-opérateurs.
+- **[HASKE Design](https://www.haskedesign.com/)** : Site officiel d'un atelier créatif à Ouagadougou, avec galerie filtrable, configurateur de brief et contact WhatsApp.
 
 ---
 
