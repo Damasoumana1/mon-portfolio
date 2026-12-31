@@ -254,8 +254,8 @@ export const translations = {
         // Contact Section
         consultation: {
             title: "Besoin d'un conseil en IA ?",
-            description: "Une heure en ligne pour faire avancer votre projet : choix de la solution, données, modèles, vision par ordinateur, NLP ou déploiement.",
-            terms: "Consultation payante • 1 h • Tarif sur demande",
+            description: "30 minutes en ligne pour faire avancer votre projet : choix de la solution, données, modèles, vision par ordinateur, NLP ou déploiement.",
+            terms: "Consultation payante • 30 min • Tarif sur demande",
             whatsapp: "Réserver sur WhatsApp",
             calendly: "Choisir un créneau",
             whatsappMessage: "Bonjour Soumana, je souhaite réserver une consultation en IA. Mon besoin : ",
@@ -558,8 +558,8 @@ export const translations = {
         // Contact Section
         consultation: {
             title: "Need AI advice?",
-            description: "One hour online to move your project forward: choosing a solution, data, models, computer vision, NLP, or deployment.",
-            terms: "Paid consultation • 1 hour • Rates on request",
+            description: "30 minutes online to move your project forward: choosing a solution, data, models, computer vision, NLP, or deployment.",
+            terms: "Paid consultation • 30 min • Rates on request",
             whatsapp: "Book on WhatsApp",
             calendly: "Pick a time slot",
             whatsappMessage: "Hello Soumana, I would like to book an AI consultation. My need: ",
