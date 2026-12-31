@@ -3,7 +3,7 @@
 ## 🌍 Fonctionnalité Multilingue
 
 Ce portfolio supporte maintenant deux langues :
-- **Français** (langue par défaut)
+- **Français**
 - **Anglais**
 
 ## 🚀 Fonctionnalités Implémentées
@@ -128,22 +128,8 @@ Ce portfolio supporte maintenant deux langues :
    - La préférence est sauvegardée automatiquement
 
 2. **Langue par défaut** :
-   - Le site se charge en français par défaut
+   - Le site suit la langue du navigateur (français ou anglais)
    - La dernière langue sélectionnée est mémorisée
-
-## 🧪 Tests
-
-Un utilitaire de test est disponible dans `src/utils/testTranslations.js` :
-
-```javascript
-import { testTranslations, validateTranslationStructure } from './utils/testTranslations';
-
-// Tester toutes les traductions
-testTranslations();
-
-// Valider la structure
-validateTranslationStructure();
-```
 
 ## 📁 Structure des Fichiers
 
@@ -155,19 +141,17 @@ src/
 │   └── translations.js              # Fichier principal des traductions
 ├── data/
 │   └── projectsData.js              # Données des projets traduites
-├── components/
-│   ├── LanguageSelector.jsx         # Composant sélecteur de langue
-│   ├── Navbar.jsx                   # Navigation traduite
-│   ├── Hero.jsx                     # Section hero traduite
-│   ├── About.jsx                    # Section à propos traduite
-│   ├── Formation.jsx                # Section formation traduite
-│   ├── Skills.jsx                   # Section compétences traduite
-│   ├── Projects.jsx                 # Section projets traduite
-│   ├── Certificates.jsx             # Section certificats traduite
-│   ├── Contact.jsx                  # Section contact traduite
-│   └── Footer.jsx                   # Pied de page traduit
-└── utils/
-    └── testTranslations.js          # Utilitaires de test
+└── components/
+    ├── LanguageSelector.jsx         # Composant sélecteur de langue
+    ├── Navbar.jsx                   # Navigation traduite
+    ├── Hero.jsx                     # Section hero traduite
+    ├── About.jsx                    # Section à propos traduite
+    ├── Formation.jsx                # Section formation traduite
+    ├── Skills.jsx                   # Section compétences traduite
+    ├── Projects.jsx                 # Section projets traduite
+    ├── Certificates.jsx             # Section certificats traduite
+    ├── Contact.jsx                  # Section contact traduite
+    └── Footer.jsx                   # Pied de page traduit
 ```
 
 ## 🎨 Personnalisation

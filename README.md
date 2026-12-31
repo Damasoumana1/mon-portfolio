@@ -5,7 +5,7 @@ Bienvenue sur le dépôt de mon portfolio professionnel. Ce projet est une vitri
 ---
 
 ### 🌟 Points Forts du Profil
-- **Rôles & Distinctions** : **Machine Learning Engineering Intern @ FlyRank AI**, **PyTorch Foundation Ambassador**, Fondateur de **Scoinvestigator AI**, Ambassadeur étudiant du **PNUD (UNDP)**.
+- **Rôles & Distinctions** : **PyTorch Foundation Ambassador**, Fondateur de **Scoinvestigator AI**, Ambassadeur étudiant du **PNUD (UNDP)**.
 - **Expertise IA & Agentique** : Model Context Protocol (MCP, FastMCP), Agentic AI (RAG, LangGraph), Deep Learning (YOLOv10-X, Vision par ordinateur), Modèles Vocaux multilingues (Whisper STT, VITS TTS).
 - **Projets Open Source Phares** : Créateur de **JobPilot Africa (MCP Server)** et collection open-source sur Hugging Face pour langues africaines (Mooré, Dioula).
 - **Full Stack & Fintech** : Architectures sécurisées (Auth MFA/JWT, RBAC) et passerelles de paiement (LigdiCash, Orange/Moov Money, Wave).

@@ -1,4 +1,4 @@
-import { motion } from 'framer-motion';
+import * as motion from 'framer-motion/m';
 import Card from './UI/Card.jsx';
 import ProgressBar from './UI/ProgressBar.jsx';
 import { useLanguage } from '../contexts/LanguageContext';
@@ -88,7 +88,7 @@ const Skills = () => {
                     initial={{ opacity: 0, y: 50 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.8 }}
-                    className="text-4xl font-bold text-center mb-16 text-blue-400"
+                    className="text-4xl font-bold text-center mb-16 text-accent"
                 >
                     {getTranslation(language, 'skills.title')}
                 </motion.h2>
@@ -97,8 +97,8 @@ const Skills = () => {
                     {/* Colonne GAUCHE : Expertises Principales */}
                     <div className="space-y-8 lg:space-y-12">
                         <Card>
-                            <h3 className="text-2xl font-semibold mb-8 text-blue-500 flex items-center">
-                                <Monitor className="mr-3 text-blue-500" size={28} />
+                            <h3 className="text-2xl font-semibold mb-8 text-accent flex items-center">
+                                <Monitor className="mr-3 text-accent" size={28} />
                                 {getTranslation(language, 'skills.webMobile')}
                             </h3>
                             <div className="space-y-6">
@@ -112,8 +112,8 @@ const Skills = () => {
                         </Card>
 
                         <Card>
-                            <h3 className="text-2xl font-semibold mb-8 text-blue-500 flex items-center">
-                                <Brain className="mr-3 text-blue-500" size={28} />
+                            <h3 className="text-2xl font-semibold mb-8 text-accent flex items-center">
+                                <Brain className="mr-3 text-accent" size={28} />
                                 {getTranslation(language, 'skills.aiDataScience')}
                             </h3>
                             <div className="space-y-6">
@@ -130,8 +130,8 @@ const Skills = () => {
                     {/* Colonne DROITE : Services, DevOps & Outils */}
                     <div className="space-y-12">
                         <Card>
-                            <h3 className="text-2xl font-semibold mb-8 text-blue-500 flex items-center">
-                                <Database className="mr-3 text-blue-500" size={28} />
+                            <h3 className="text-2xl font-semibold mb-8 text-accent flex items-center">
+                                <Database className="mr-3 text-accent" size={28} />
                                 {getTranslation(language, 'skills.apiDatabase')}
                             </h3>
                             <div className="space-y-6">
@@ -140,7 +140,7 @@ const Skills = () => {
                                 ))}
                             </div>
                             <div className="mt-8 border-t border-gray-700/50 pt-6">
-                                <h4 className="text-sm font-uppercase tracking-wider text-gray-400 mb-4 uppercase">Technos & Tools</h4>
+                                <h4 className="text-sm font-uppercase tracking-wider text-muted mb-4 uppercase">Technos & Tools</h4>
                                 <div className="flex flex-wrap gap-2">
                                     {[...backendAPIs, ...databases].map(skill => <SkillBadge key={skill} name={skill} color="indigo" />)}
                                 </div>
@@ -148,15 +148,15 @@ const Skills = () => {
                         </Card>
 
                         <Card>
-                            <h3 className="text-2xl font-semibold mb-8 text-blue-500 flex items-center">
-                                <Cloud className="mr-3 text-blue-500" size={28} />
+                            <h3 className="text-2xl font-semibold mb-8 text-accent flex items-center">
+                                <Cloud className="mr-3 text-accent" size={28} />
                                 {getTranslation(language, 'skills.deployment')}
                             </h3>
                             <div className="flex flex-wrap gap-2">
                                 {devOpsCloud.map(skill => <SkillBadge key={skill} name={skill} color="purple" />)}
                             </div>
                             <div className="mt-8 border-t border-gray-700/50 pt-6">
-                                <h4 className="text-sm font-uppercase tracking-wider text-gray-400 mb-4 uppercase">{getTranslation(language, 'skills.tools')}</h4>
+                                <h4 className="text-sm font-uppercase tracking-wider text-muted mb-4 uppercase">{getTranslation(language, 'skills.tools')}</h4>
                                 <div className="flex flex-wrap gap-2">
                                     {designTools.map(skill => <SkillBadge key={skill} name={skill} color="gray" />)}
                                 </div>
@@ -164,8 +164,8 @@ const Skills = () => {
                         </Card>
 
                         <Card>
-                            <h3 className="text-2xl font-semibold mb-8 text-blue-500 flex items-center">
-                                <Shield className="mr-3 text-blue-500" size={28} />
+                            <h3 className="text-2xl font-semibold mb-8 text-accent flex items-center">
+                                <Shield className="mr-3 text-accent" size={28} />
                                 {getTranslation(language, 'skills.cybersecurity')} & {getTranslation(language, 'skills.iot')}
                             </h3>
                             <div className="space-y-6 mb-8">
@@ -174,7 +174,7 @@ const Skills = () => {
                                 ))}
                             </div>
                             <div className="border-t border-gray-700/50 pt-6">
-                                <h4 className="text-sm font-uppercase tracking-wider text-gray-400 mb-4 uppercase">Other Skills</h4>
+                                <h4 className="text-sm font-uppercase tracking-wider text-muted mb-4 uppercase">Other Skills</h4>
                                 <div className="flex flex-wrap gap-2">
                                     {otherSkills.map(skill => <SkillBadge key={skill} name={skill} color="slate" />)}
                                 </div>
@@ -186,8 +186,8 @@ const Skills = () => {
                 {/* Soft Skills & Interests */}
                 <div className="mt-12 grid grid-cols-1 lg:grid-cols-2 gap-12">
                     <Card>
-                        <h3 className="text-2xl font-semibold mb-8 text-blue-500 flex items-center">
-                            <UserCheck className="mr-3 text-blue-500" size={28} />
+                        <h3 className="text-2xl font-semibold mb-8 text-accent flex items-center">
+                            <UserCheck className="mr-3 text-accent" size={28} />
                             {getTranslation(language, 'skills.personalSkills')}
                         </h3>
                         <div className="flex flex-wrap gap-3">
@@ -197,7 +197,7 @@ const Skills = () => {
                                     initial={{ opacity: 0, scale: 0.8 }}
                                     animate={{ opacity: 1, scale: 1 }}
                                     transition={{ duration: 0.4, delay: index * 0.05 }}
-                                    className="px-4 py-2 bg-blue-500/10 border border-blue-500/30 text-blue-300 rounded-full text-sm font-medium"
+                                    className="px-4 py-2 bg-blue-500/10 border border-blue-500/30 text-accent rounded-full text-sm font-medium"
                                 >
                                     {skill}
                                 </motion.span>
@@ -206,8 +206,8 @@ const Skills = () => {
                     </Card>
 
                     <Card>
-                        <h3 className="text-2xl font-semibold mb-8 text-blue-500 flex items-center">
-                            <Sparkles className="mr-3 text-blue-500" size={28} />
+                        <h3 className="text-2xl font-semibold mb-8 text-accent flex items-center">
+                            <Sparkles className="mr-3 text-accent" size={28} />
                             {getTranslation(language, 'skills.interests')}
                         </h3>
                         <div className="flex flex-wrap gap-3">
@@ -217,7 +217,7 @@ const Skills = () => {
                                     initial={{ opacity: 0, scale: 0.8 }}
                                     animate={{ opacity: 1, scale: 1 }}
                                     transition={{ duration: 0.4, delay: index * 0.05 }}
-                                    className="px-4 py-2 bg-purple-500/10 border border-purple-500/30 text-purple-300 rounded-full text-sm font-medium"
+                                    className="px-4 py-2 bg-purple-500/10 border border-purple-500/30 text-purple-800 dark:text-purple-300 rounded-full text-sm font-medium"
                                 >
                                     {interest}
                                 </motion.span>
@@ -232,12 +232,12 @@ const Skills = () => {
 
 const SkillBadge = ({ name, color = "blue" }) => {
     const colors = {
-        blue: "bg-blue-500/10 text-blue-400 border-blue-500/20",
-        indigo: "bg-indigo-500/10 text-indigo-400 border-indigo-500/20",
-        purple: "bg-purple-500/10 text-purple-400 border-purple-500/20",
+        blue: "bg-blue-500/10 text-accent border-blue-500/20",
+        indigo: "bg-indigo-500/10 text-indigo-800 dark:text-indigo-300 border-indigo-500/20",
+        purple: "bg-purple-500/10 text-purple-800 dark:text-purple-300 border-purple-500/20",
         cyan: "bg-cyan-500/10 text-cyan-400 border-cyan-500/20",
-        gray: "bg-gray-500/10 text-gray-400 border-gray-500/20",
-        slate: "bg-slate-500/10 text-slate-300 border-slate-500/20",
+        gray: "bg-gray-500/10 text-muted border-gray-500/20",
+        slate: "bg-slate-500/10 text-slate-700 dark:text-slate-300 border-slate-500/20",
     };
 
     return (

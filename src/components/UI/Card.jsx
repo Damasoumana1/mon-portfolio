@@ -1,4 +1,4 @@
-import { motion } from 'framer-motion';
+import * as motion from 'framer-motion/m';
 import { useInView } from 'react-intersection-observer';
 
 const Card = ({ children, className = '' }) => {

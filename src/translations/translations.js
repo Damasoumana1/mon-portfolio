@@ -1,5 +1,14 @@
 export const translations = {
     fr: {
+        // Consentement (mesure d'audience)
+        consent: {
+            label: "Cookies",
+            text: "J'utilise Google Analytics et Microsoft Clarity pour mesurer l'audience de ce site. Rien n'est chargé sans votre accord.",
+            refuse: "Refuser",
+            accept: "Accepter",
+            manage: "Gérer les cookies"
+        },
+
         // Navigation
         nav: {
             home: "Accueil",
@@ -8,7 +17,9 @@ export const translations = {
             skills: "Compétences",
             projects: "Projets",
             certificates: "Certificats",
-            contact: "Contact"
+            contact: "Contact",
+            openMenu: "Ouvrir le menu",
+            closeMenu: "Fermer le menu"
         },
 
         // Hero Section
@@ -34,7 +45,7 @@ export const translations = {
             education: "Formation",
             interests: "Centres d'Intérêt",
             experienceTitle: "Expérience",
-            experienceText: "Ingénieur IA/ML et développeur logiciel. Actuellement Machine Learning Engineering Intern chez FlyRank AI (search analytics, embeddings, intent modeling) et actif dans la recherche appliquée et l'écosystème open-source (PyTorch Foundation Ambassador, Hugging Face), je développe des modèles d'IA de pointe et des architectures logicielles de bout en bout.",
+            experienceText: "Ingénieur IA/ML et développeur logiciel expérimenté. Actif dans la recherche appliquée et l'écosystème open-source (PyTorch, Hugging Face), je développe des modèles d'IA de pointe et des applications full-stack et edge de bout en bout.",
             educationText: "Master en Réseaux Émergents, IoT et Intelligence Embarquée (IA) à l'Université Joseph Ki-Zerbo (en cours). Diplômé d'un B.Sc. en Informatique, Programmation et Entrepreneuriat au Burkina Institute of Technology (BIT) avec mention Très Bonne (19/20).",
             interestsText: "Passionné par l'innovation technologique, le deep learning multimodal, l'IA neuro-symbolique, l'Edge AI et l'entrepreneuriat technologique. Investi dans la création de solutions à impact positif pour l'Afrique et le monde.",
             whoAmI: "Qui suis-je ?",
@@ -271,6 +282,15 @@ export const translations = {
     },
 
     en: {
+        // Consentement (mesure d'audience)
+        consent: {
+            label: "Cookies",
+            text: "I use Google Analytics and Microsoft Clarity to measure traffic on this site. Nothing loads without your consent.",
+            refuse: "Decline",
+            accept: "Accept",
+            manage: "Manage cookies"
+        },
+
         // Navigation
         nav: {
             home: "Home",
@@ -279,7 +299,9 @@ export const translations = {
             skills: "Skills",
             projects: "Projects",
             certificates: "Certificates",
-            contact: "Contact"
+            contact: "Contact",
+            openMenu: "Open menu",
+            closeMenu: "Close menu"
         },
 
         // Hero Section
@@ -305,7 +327,7 @@ export const translations = {
             education: "Education",
             interests: "Interests",
             experienceTitle: "Experience",
-            experienceText: "Experienced AI/ML Engineer and Software Developer. Currently Machine Learning Engineering Intern at FlyRank AI (search analytics, embeddings, intent modeling) and active in the open-source and research ecosystem (PyTorch Foundation Ambassador, Hugging Face), developing cutting-edge AI architectures and robust software applications.",
+            experienceText: "Experienced AI/ML Engineer and Software Developer. Deeply engaged in applied research and the open-source ecosystem (PyTorch, Hugging Face), developing cutting-edge AI architectures and robust full-stack/edge applications.",
             educationText: "Master's in Emerging Networks, IoT, and Embedded Intelligence (AI) at Joseph Ki-Zerbo University (ongoing). Graduated with top honors (19/20 - GPA 4.0 equiv.) in Computer Science, Programming and Entrepreneurship from Burkina Institute of Technology (BIT).",
             interestsText: "Passionate about technological innovation, multimodal deep learning, neuro-symbolic AI, Edge AI, and tech entrepreneurship. Committed to building technology that delivers tangible positive impact in Africa and worldwide.",
             whoAmI: "Who am I?",

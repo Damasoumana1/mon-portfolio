@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr">
+<html lang="en" class="dark">
 
 <head>
   <meta charset="UTF-8" />
@@ -26,22 +26,13 @@
   <meta name="twitter:description" content="AI/ML Engineer & Software Developer | PyTorch Foundation Ambassador | Founder @ Scoinvestigator AI | Computer Vision, NLP & Edge AI" />
   <meta name="twitter:image" content="https://soumanadama.netlify.app/assets/pro_dama.jpg" />
 
-  <!-- Google Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-VF58WDFHTB"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag() { dataLayer.push(arguments); }
-    gtag('js', new Date());
-    gtag('config', 'G-VF58WDFHTB');
-  </script>
+  <link rel="preload" as="image" href="/assets/pro_dama.webp" type="image/webp" fetchpriority="high" />
 
-  <!-- Microsoft Clarity -->
-  <script type="text/javascript">
-    (function (c, l, a, r, i, t, y) {
-      c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments) };
-      t = l.createElement(r); t.async = 1; t.src = "https://www.clarity.ms/tag/" + i;
-      y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
-    })(window, document, "clarity", "script", "v66ec09a4v");
+  <!-- Applique le thème enregistré avant le premier affichage -->
+  <script>
+    try {
+      if (localStorage.getItem('theme') === 'light') document.documentElement.className = 'light';
+    } catch (e) { /* stockage indisponible : thème sombre */ }
   </script>
 </head>
 

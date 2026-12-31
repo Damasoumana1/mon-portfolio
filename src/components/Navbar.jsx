@@ -1,6 +1,5 @@
 import { useState } from 'react';
-import { motion } from 'framer-motion';
-import { Link } from 'react-scroll';
+import * as motion from 'framer-motion/m';
 import ThemeToggle from './UI/ThemeToggle';
 import LanguageSelector from './LanguageSelector';
 import { useLanguage } from '../contexts/LanguageContext';
@@ -33,21 +32,19 @@ const Navbar = () => {
             whileHover={{ scale: 1.1 }}
             className="flex items-center"
           >
-            <span className="text-2xl font-bold text-blue-400">Soumana</span>
+            <span className="text-2xl font-bold text-accent">Soumana</span>
           </motion.div>
           <div className="hidden md:flex items-center space-x-6">
             {navItems.map((item) => (
-              <Link
+              <a
                 key={item.key}
-                to={item.section}
-                smooth={true}
-                duration={500}
+                href={`#${item.section}`}
                 className="relative cursor-pointer transition-colors duration-300 group"
                 style={{ color: 'var(--text-secondary)' }}
               >
                 {getTranslation(language, `nav.${item.key}`)}
                 <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-blue-400 transition-all duration-300 group-hover:w-full"></span>
-              </Link>
+              </a>
             ))}
           </div>
           <div className="hidden md:flex items-center space-x-4">
@@ -59,7 +56,10 @@ const Navbar = () => {
             <ThemeToggle />
             <button
               onClick={() => setIsOpen(!isOpen)}
-              className="focus:outline-none"
+              type="button"
+              aria-label={getTranslation(language, isOpen ? 'nav.closeMenu' : 'nav.openMenu')}
+              aria-expanded={isOpen}
+              className="p-2"
               style={{ color: 'var(--text-primary)' }}
             >
               <svg className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -82,17 +82,15 @@ const Navbar = () => {
         >
           <div className="px-2 pt-2 pb-3 space-y-1 sm:px-3">
             {navItems.map((item) => (
-              <Link
+              <a
                 key={item.key}
-                to={item.section}
-                smooth={true}
-                duration={500}
+                href={`#${item.section}`}
                 className="block px-3 py-2 rounded-md text-base font-medium transition-colors"
                 style={{ color: 'var(--text-secondary)' }}
                 onClick={() => setIsOpen(false)}
               >
                 {getTranslation(language, `nav.${item.key}`)}
-              </Link>
+              </a>
             ))}
           </div>
         </motion.div>

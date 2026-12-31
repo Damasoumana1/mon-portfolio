@@ -1,5 +1,5 @@
 import React from 'react';
-import { motion } from 'framer-motion';
+import * as motion from 'framer-motion/m';
 import { useLanguage } from '../contexts/LanguageContext';
 
 const LanguageSelector = () => {
@@ -8,22 +8,20 @@ const LanguageSelector = () => {
     return (
         <motion.button
             onClick={toggleLanguage}
+            aria-label={language === 'fr' ? 'FR – Switch to English' : 'EN – Passer en français'}
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
             className="flex items-center space-x-2 px-3 py-2 rounded-lg bg-blue-500/10 hover:bg-blue-500/20 transition-colors border border-blue-500/20"
         >
             <div className="flex items-center space-x-1">
-                <span className="text-sm font-medium text-blue-400">
-                    {language === 'fr' ? '🇫🇷' : '🇺🇸'}
-                </span>
-                <span className="text-sm font-medium text-blue-400">
+                <span className="text-sm font-medium text-accent">
                     {language === 'fr' ? 'FR' : 'EN'}
                 </span>
             </div>
             <motion.div
                 animate={{ rotate: language === 'fr' ? 0 : 180 }}
                 transition={{ duration: 0.3 }}
-                className="text-blue-400"
+                className="text-accent"
             >
                 <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
                     <path

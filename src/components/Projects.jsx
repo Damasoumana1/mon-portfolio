@@ -1,10 +1,35 @@
-import { motion } from 'framer-motion';
+import * as motion from 'framer-motion/m';
 import { useInView } from 'react-intersection-observer';
 import Button from './UI/Button';
 import { useLanguage } from '../contexts/LanguageContext';
 import { getTranslation } from '../translations/translations';
 import { projectsData } from '../data/projectsData';
 import { trackProjectView, trackProjectVideoView } from '../utils/analytics';
+
+// Couverture de repli pour les projets sans capture d'écran
+const ProjectCover = ({ project }) => {
+  if (!project.image) {
+    return (
+      <div
+        aria-hidden="true"
+        className="w-full h-48 flex flex-col justify-end p-4 bg-gradient-to-br from-blue-700 via-blue-900 to-slate-900"
+      >
+        <span className="text-white text-2xl font-bold leading-tight">{project.title.split(/ [–-] | ?: /)[0]}</span>
+        <span className="text-blue-200 text-sm mt-1">{project.technologies.slice(0, 3).join(' • ')}</span>
+      </div>
+    );
+  }
+
+  return (
+    <img
+      src={project.image}
+      alt={project.title}
+      className="w-full h-48 object-cover"
+      loading="lazy"
+      decoding="async"
+    />
+  );
+};
 
 const Projects = () => {
   const { ref, inView } = useInView({ triggerOnce: true, threshold: 0.3 });
@@ -20,7 +45,7 @@ const Projects = () => {
           initial={{ opacity: 0, y: 50 }}
           animate={inView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.8 }}
-          className="text-4xl font-bold text-center mb-12 text-blue-400"
+          className="text-4xl font-bold text-center mb-12 text-accent"
         >
           {getTranslation(language, 'projects.title')}
         </motion.h2>
@@ -29,30 +54,21 @@ const Projects = () => {
             <motion.div
               key={project.title}
               initial={{ opacity: 0, y: 50 }}
-              animate={inView ? { opacity: 1, y: 0 } : {}}
-              transition={{ duration: 0.8, delay: index * 0.2 }}
-              className={`rounded-lg shadow-lg overflow-hidden ${project.featured ? 'ring-2 ring-blue-400' : ''}`} style={{ backgroundColor: 'var(--bg-primary)' }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.1 }}
+              transition={{ duration: 0.5, delay: (index % 3) * 0.1 }}
+              className={`flex flex-col rounded-lg shadow-lg overflow-hidden ${project.featured ? 'ring-2 ring-blue-400' : ''}`} style={{ backgroundColor: 'var(--bg-primary)' }}
             >
               <div className="relative">
-                <img
-                  src={project.image}
-                  alt={project.title}
-                  className="w-full h-48 object-cover"
-                  loading="lazy"
-                  decoding="async"
-                  onError={(e) => {
-                    e.target.onerror = null;
-                    e.target.src = `https://placehold.co/600x400/1a202c/3b82f6?text=${encodeURIComponent(project.title)}`;
-                  }}
-                />
+                <ProjectCover project={project} />
                 {project.featured && (
-                  <div className="absolute top-2 right-2 bg-blue-500 text-white px-2 py-1 rounded text-xs font-semibold">
+                  <div className="absolute top-2 right-2 bg-blue-600 text-white px-2 py-1 rounded text-xs font-semibold">
                     {getTranslation(language, 'projects.mainProject')}
                   </div>
                 )}
               </div>
-              <div className="p-4">
-                <h3 className="text-xl font-semibold text-blue-400 mb-2">{project.title}</h3>
+              <div className="p-4 flex-1 flex flex-col">
+                <h3 className="text-xl font-semibold text-accent mb-2">{project.title}</h3>
                 <p className="mb-3 text-sm" style={{ color: 'var(--text-secondary)' }}>{project.description}</p>
                 <div className="mb-3">
                   <p className="text-xs mb-1" style={{ color: 'var(--text-secondary)', opacity: 0.8 }}>
@@ -64,12 +80,12 @@ const Projects = () => {
                 </div>
                 <div className="flex flex-wrap gap-2 mb-4">
                   {project.technologies.map((tech, idx) => (
-                    <span key={idx} className="text-xs bg-blue-500 text-white px-2 py-1 rounded">
+                    <span key={idx} className="text-xs bg-blue-600 text-white px-2 py-1 rounded">
                       {tech}
                     </span>
                   ))}
                 </div>
-                <div className="flex gap-2 flex-wrap">
+                <div className="flex gap-2 flex-wrap mt-auto">
                   {project.url && project.url !== '#' && (
                     <Button
                       onClick={() => {

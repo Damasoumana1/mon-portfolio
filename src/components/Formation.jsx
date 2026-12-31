@@ -1,4 +1,4 @@
-import { motion } from 'framer-motion';
+import * as motion from 'framer-motion/m';
 import { useInView } from 'react-intersection-observer';
 import { useLanguage } from '../contexts/LanguageContext';
 import { getTranslation } from '../translations/translations';
@@ -15,7 +15,7 @@ const Formation = () => {
           initial={{ opacity: 0, y: 50 }}
           animate={inView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.8 }}
-          className="text-4xl font-bold text-center mb-12 text-blue-400"
+          className="text-4xl font-bold text-center mb-12 text-accent"
         >
           {getTranslation(language, 'formation.title')}
         </motion.h2>
@@ -30,7 +30,7 @@ const Formation = () => {
             {/* Item 0 - Master (left on desktop, stacked on mobile) */}
             <div className="flex flex-col md:flex-row items-center mb-8 w-full">
               <div className="md:w-5/12 w-full p-4 md:p-6 rounded-lg shadow-md order-3 md:order-1 break-words whitespace-normal border border-blue-500/20" style={{ backgroundColor: 'var(--bg-secondary)', color: 'var(--text-primary)' }}>
-                <h3 className="text-lg md:text-xl font-semibold text-blue-400 mb-2">{getTranslation(language, 'formation.degree0')}</h3>
+                <h3 className="text-lg md:text-xl font-semibold text-accent mb-2">{getTranslation(language, 'formation.degree0')}</h3>
                 <p className="text-sm md:text-base mb-1 font-medium" style={{ color: 'var(--text-primary)' }}>{getTranslation(language, 'formation.specialization0')}</p>
                 <p className="text-sm md:text-base mb-2" style={{ color: 'var(--text-secondary)' }}>{getTranslation(language, 'formation.school0')}</p>
                 <p className="text-sm md:text-base font-semibold" style={{ color: 'var(--text-primary)' }}>{getTranslation(language, 'formation.years0')}</p>
@@ -56,7 +56,7 @@ const Formation = () => {
                 </div>
               </div>
               <div className="md:w-5/12 w-full p-4 md:p-6 rounded-lg shadow-md break-words whitespace-normal border border-blue-500/20" style={{ backgroundColor: 'var(--bg-secondary)', color: 'var(--text-primary)' }}>
-                <h3 className="text-lg md:text-xl font-semibold text-blue-400 mb-2">{getTranslation(language, 'formation.bachelorSchool')}</h3>
+                <h3 className="text-lg md:text-xl font-semibold text-accent mb-2">{getTranslation(language, 'formation.bachelorSchool')}</h3>
                 <ul className="list-disc pl-5 text-sm md:text-base space-y-1 mb-3" style={{ color: 'var(--text-secondary)' }}>
                   <li><strong>{getTranslation(language, 'formation.bachelorDegree')}</strong></li>
                   <li>{getTranslation(language, 'formation.bachelorSpecialization')}</li>
@@ -82,7 +82,7 @@ const Formation = () => {
             {/* Item 2 - High School (left on desktop, stacked on mobile) */}
             <div className="flex flex-col md:flex-row items-center mb-8 w-full">
               <div className="md:w-5/12 w-full p-4 rounded-lg shadow-md order-3 md:order-1 break-words whitespace-normal border border-blue-500/10" style={{ backgroundColor: 'var(--bg-secondary)', color: 'var(--text-primary)' }}>
-                <h3 className="text-lg md:text-xl font-semibold text-blue-400">{getTranslation(language, 'formation.degree2')}</h3>
+                <h3 className="text-lg md:text-xl font-semibold text-accent">{getTranslation(language, 'formation.degree2')}</h3>
                 <p className="text-sm md:text-base" style={{ color: 'var(--text-secondary)' }}>{getTranslation(language, 'formation.school2')}</p>
                 <p className="text-sm md:text-base" style={{ color: 'var(--text-secondary)' }}>{getTranslation(language, 'formation.years2')}</p>
               </div>

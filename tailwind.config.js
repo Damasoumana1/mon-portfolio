@@ -4,9 +4,12 @@ export default {
     "./index.html",
     "./src/**/*.{js,ts,jsx,tsx}",
   ],
+  darkMode: 'class',
   theme: {
     extend: {
       colors: {
+        accent: "var(--accent-text)",
+        muted: "var(--text-secondary)",
         primary: "#0ea5e9",
         secondary: "#0369a1",
         dark: "#0f172a",

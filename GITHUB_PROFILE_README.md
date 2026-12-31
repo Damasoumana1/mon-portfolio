@@ -32,7 +32,6 @@
 ## 🧠 About Me
 
 - 🚀 **Current Roles:** 
-  - **Machine Learning Engineering Intern** at **FlyRank AI** *(Applied ML for search & analytics, embeddings, intent modeling)*
   - **AI/ML Engineer & Software Developer**
   - **PyTorch Foundation Ambassador** *(Official Ambassador for PyTorch & Linux Foundation)*
   - **Founder @ Scoinvestigator AI** *(Autonomous Multi-Agent AI for Scientific Research)*

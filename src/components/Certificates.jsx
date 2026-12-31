@@ -1,8 +1,7 @@
-import { motion } from 'framer-motion';
+import * as motion from 'framer-motion/m';
 import { useInView } from 'react-intersection-observer';
 import { useLanguage } from '../contexts/LanguageContext';
 import { getTranslation } from '../translations/translations';
-import { useState } from 'react';
 
 const certificates = [
   {
@@ -15,7 +14,7 @@ const certificates = [
       fr: "Formation intensive sur les algorithmes quantiques (VQE, Quantum Walks), les qubits supraconducteurs et les circuits quantiques à l'IISc.",
       en: "Intensive workshop on Quantum algorithms (VQE, Quantum Walks), superconducting qubits, and quantum circuits at IISc."
     },
-    image: "/assets/qc_certificate.png"
+    image: "/assets/qc_certificate.webp"
   },
   {
     id: 1,
@@ -26,8 +25,7 @@ const certificates = [
     description: {
       fr: "Formation complète sur le développement de produits numériques depuis les bases jusqu'à la mise en production.",
       en: "Comprehensive training on digital product development from basics to production deployment."
-    },
-    image: "/assets/certificates/cert1.jpg"
+    }
   },
   {
     id: 2,
@@ -38,8 +36,7 @@ const certificates = [
     description: {
       fr: "Certification professionnelle en analyse de données avec Google, couvrant les outils et techniques d'analyse avancée.",
       en: "Professional certification in data analytics with Google, covering advanced analysis tools and techniques."
-    },
-    image: "/assets/certificates/cert2.jpg"
+    }
   },
   {
     id: 3,
@@ -53,8 +50,7 @@ const certificates = [
     description: {
       fr: "Certificat de volontariat des Nations Unies en communication communautaire et support administratif.",
       en: "United Nations volunteer certificate in community communication and administrative support."
-    },
-    image: "/assets/certificates/cert3.jpg"
+    }
   },
   {
     id: 4,
@@ -65,8 +61,7 @@ const certificates = [
     description: {
       fr: "Aperçu de l'intelligence artificielle générative pour les chefs de projet et managers.",
       en: "Overview of generative artificial intelligence for project managers and team leaders."
-    },
-    image: "/assets/certificates/cert4.jpg"
+    }
   },
   {
     id: 5,
@@ -77,8 +72,7 @@ const certificates = [
     description: {
       fr: "Formation pratique sur le développement de l'IA avec Responsible AI Dashboard et Azure Content Security pour Azure Open AI.",
       en: "Practical training on AI development with Responsible AI Dashboard and Azure Content Security for Azure Open AI."
-    },
-    image: "/assets/certificates/cert5.jpg"
+    }
   },
   {
     id: 6,
@@ -89,8 +83,7 @@ const certificates = [
     description: {
       fr: "Spécialisation en sécurité en ligne et protection des données sur Internet.",
       en: "Specialization in online security and Internet data protection."
-    },
-    image: "/assets/certificates/cert6.jpg"
+    }
   },
   {
     id: 7,
@@ -101,8 +94,7 @@ const certificates = [
     description: {
       fr: "Introduction aux concepts fondamentaux de l'intelligence artificielle et ses applications.",
       en: "Introduction to fundamental concepts of artificial intelligence and its applications."
-    },
-    image: "/assets/certificates/cert7.jpg"
+    }
   },
   {
     id: 8,
@@ -113,8 +105,7 @@ const certificates = [
     description: {
       fr: "Certificat numérique attestant des compétences en codage et développement logiciel.",
       en: "Digital certificate attesting to coding and software development skills."
-    },
-    image: "/assets/certificates/cert8.jpg"
+    }
   },
   {
     id: 9,
@@ -125,8 +116,7 @@ const certificates = [
     description: {
       fr: "Introduction à l'IA responsable, aux grands modèles linguistiques (LLM) et à l'IA générative avec Google Cloud.",
       en: "Introduction to responsible AI, large language models (LLM) and generative AI with Google Cloud."
-    },
-    image: "/assets/certificates/cert9.jpg"
+    }
   },
   {
     id: 10,
@@ -140,8 +130,7 @@ const certificates = [
     description: {
       fr: "Formation sur les techniques de présentation persuasive de projets pour convaincre les parties prenantes.",
       en: "Training on persuasive project presentation techniques to convince stakeholders."
-    },
-    image: "/assets/certificates/cert10.jpg"
+    }
   },
   {
     id: 11,
@@ -155,8 +144,7 @@ const certificates = [
     description: {
       fr: "Certification en marketing digital utilisant l'intelligence artificielle pour optimiser les résultats commerciaux.",
       en: "Certification in digital marketing using artificial intelligence to optimize business results."
-    },
-    image: "/assets/certificates/cert11.jpg"
+    }
   },
   {
     id: 12,
@@ -167,8 +155,7 @@ const certificates = [
     description: {
       fr: "Certification en design graphique et création de contenu visuel avec Canva.",
       en: "Certification in graphic design and visual content creation with Canva."
-    },
-    image: "/assets/certificates/cert12.jpg"
+    }
   },
   {
     id: 13,
@@ -182,8 +169,7 @@ const certificates = [
     description: {
       fr: "Formation sur la rédaction efficace de CV et lettres de motivation pour optimiser les candidatures.",
       en: "Training on effective CV and cover letter writing to optimize job applications."
-    },
-    image: "/assets/certificates/cert13.jpg"
+    }
   },
   {
     id: 14,
@@ -197,8 +183,7 @@ const certificates = [
     description: {
       fr: "Certification en leadership et gestion d'équipe pour développer les compétences managériales.",
       en: "Certification in leadership and team management to develop managerial skills."
-    },
-    image: "/assets/certificates/cert14.jpg"
+    }
   },
   {
     id: 15,
@@ -212,8 +197,7 @@ const certificates = [
     description: {
       fr: "Certification en entrepreneuriat et innovation pour développer l'esprit d'entreprise et créer des solutions innovantes.",
       en: "Certification in entrepreneurship and innovation to develop entrepreneurial spirit and create innovative solutions."
-    },
-    image: "/assets/certificates/cert15.jpg"
+    }
   },
   {
     id: 16,
@@ -227,8 +211,7 @@ const certificates = [
     description: {
       fr: "Certification en gestion de médias sociaux pour le marketing digital et l'engagement communautaire.",
       en: "Certification in social media management for digital marketing and community engagement."
-    },
-    image: "/assets/certificates/cert16.jpg"
+    }
   },
   {
     id: 17,
@@ -239,8 +222,7 @@ const certificates = [
     description: {
       fr: "Certification en leadership durable et citoyen pour un impact positif dans la communauté.",
       en: "Certification in sustainable and citizen leadership for positive impact in the community."
-    },
-    image: "/assets/certificates/cert17.jpg"
+    }
   },
   {
     id: 18,
@@ -251,8 +233,7 @@ const certificates = [
     description: {
       fr: "Formation aux bases de la finance pour entrepreneurs et petites entreprises.",
       en: "Training in finance basics for entrepreneurs and small businesses."
-    },
-    image: "/assets/certificates/cert18.jpg"
+    }
   },
   {
     id: 19,
@@ -266,8 +247,7 @@ const certificates = [
     description: {
       fr: "Certification en Design Thinking pour l'innovation et la résolution créative de problèmes.",
       en: "Certification in Design Thinking for innovation and creative problem solving."
-    },
-    image: "/assets/certificates/cert19.jpg"
+    }
   },
   {
     id: 20,
@@ -281,8 +261,7 @@ const certificates = [
     description: {
       fr: "Formation sur les stratégies pour trouver des financements pour projets et entreprises.",
       en: "Training on strategies to find funding for projects and businesses."
-    },
-    image: "/assets/certificates/cert20.jpg"
+    }
   },
   {
     id: 21,
@@ -296,8 +275,7 @@ const certificates = [
     description: {
       fr: "Formation sur la stratégie de fixation des prix pour maximiser la rentabilité.",
       en: "Training on pricing strategy to maximize profitability."
-    },
-    image: "/assets/certificates/cert21.jpg"
+    }
   },
   {
     id: 22,
@@ -311,8 +289,7 @@ const certificates = [
     description: {
       fr: "Certification en entrepreneuriat social pour créer un impact positif tout en générant des revenus.",
       en: "Certification in social entrepreneurship to create positive impact while generating revenue."
-    },
-    image: "/assets/certificates/cert22.jpg"
+    }
   },
   {
     id: 23,
@@ -326,8 +303,7 @@ const certificates = [
     description: {
       fr: "Formation complète pour démarrer et gérer une petite entreprise avec succès.",
       en: "Complete training to start and manage a small business successfully."
-    },
-    image: "/assets/certificates/cert23.jpg"
+    }
   },
   {
     id: 24,
@@ -341,8 +317,7 @@ const certificates = [
     description: {
       fr: "Formation sur la création d'une proposition de valeur unique pour se démarquer sur le marché.",
       en: "Training on creating a unique value proposition to stand out in the market."
-    },
-    image: "/assets/certificates/cert24.jpg"
+    }
   },
   {
     id: 25,
@@ -353,8 +328,7 @@ const certificates = [
     description: {
       fr: "Bootcamp intensif en Machine Learning couvrant les algorithmes d'apprentissage automatique, l'analyse de données et l'intelligence artificielle appliquée.",
       en: "Intensive Machine Learning bootcamp covering machine learning algorithms, data analysis and applied artificial intelligence."
-    },
-    image: "/assets/certificates/cert25.jpg"
+    }
   },
   {
     id: 26,
@@ -365,8 +339,7 @@ const certificates = [
     description: {
       fr: "FORCE N Senegal : AI & Data (Intelligence artificielle, collecte et pré-traitement des données, NLP & Computer Vision, ML/DL, déploiement & monitoring)",
       en: "FORCE N Senegal: AI & Data (Artificial Intelligence, Data Collection and pre-processing, Natural Language Processing (NLP) & Computer Vision, ML/DL, Deployment & Monitoring)"
-    },
-    image: "/assets/certificates/cert26.jpg"
+    }
   },
 ];
 
@@ -400,51 +373,61 @@ const Certificates = () => {
           initial={{ opacity: 0, y: 50 }}
           animate={inView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.8 }}
-          className="text-4xl font-bold text-center mb-12 text-blue-400"
+          className="text-4xl font-bold text-center mb-12 text-accent"
         >
           {getTranslation(language, 'certificates.title')}
         </motion.h2>
 
         {categories.map((cat) => (
           <div key={cat} className="mb-12">
-            <h3 className="text-2xl font-bold text-blue-300 mb-6">{cat}</h3>
+            <h3 className="text-2xl font-bold text-accent mb-6">{cat}</h3>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
               {grouped[cat].map((certificate) => (
                 <div
                   key={certificate.id}
-                  className="p-6 rounded-lg shadow-lg h-full flex flex-col"
+                  className={`p-6 rounded-lg shadow-lg h-full flex flex-col border-l-4 border-blue-600 ${certificate.image ? 'md:col-span-full md:flex-row md:gap-8' : ''}`}
                   style={{
                     backgroundColor: 'var(--bg-secondary)',
                     transform: 'translateZ(0)'
                   }}
                 >
-                  <CertificateImage image={certificate.image} title={certificate.title} />
+                  {certificate.image && (
+                    <img
+                      src={certificate.image}
+                      alt={certificate.title}
+                      className="w-full md:w-80 h-48 md:h-56 object-cover rounded-lg mb-4 md:mb-0"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  )}
 
                   <div className="flex-1 flex flex-col">
-                    <h3 className="text-xl font-semibold mb-2 text-blue-400">
+                    <h4 className="text-xl font-semibold mb-2 text-accent">
                       {certificate.title}
-                    </h3>
+                    </h4>
 
-                    <div className="mb-2 text-sm text-gray-300">
+                    <div className="mb-2 text-sm text-muted">
                       <p><strong>{getTranslation(language, 'certificates.organization')}:</strong> {getLocalizedText(certificate.organization)}</p>
                       <p><strong>{getTranslation(language, 'certificates.date')}:</strong> {certificate.date}</p>
                     </div>
 
-                    <p className="mb-4 flex-1 text-sm text-gray-400">
+                    <p className="mb-4 flex-1 text-sm text-muted">
                       {getLocalizedText(certificate.description)}
                     </p>
 
-                    <button
-                      onClick={() => {
-                        window.open(certificate.image, '_blank');
-                      }}
-                      className="w-full bg-blue-500 hover:bg-blue-600 text-white py-2 px-4 rounded-lg transition-colors duration-300 flex items-center justify-center"
-                    >
-                      <svg className="w-4 h-4 mr-2" fill="currentColor" viewBox="0 0 24 24">
-                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 15h2v-6h-2v6zm0-8h2V7h-2v2z" />
-                      </svg>
-                      {getTranslation(language, 'certificates.viewCertificate')}
-                    </button>
+                    {certificate.image && (
+                      <button
+                        onClick={() => {
+                          window.open(certificate.image, '_blank');
+                        }}
+                        className="w-full bg-blue-600 hover:bg-blue-700 text-white py-2 px-4 rounded-lg transition-colors duration-300 flex items-center justify-center"
+                      >
+                        <svg className="w-4 h-4 mr-2" fill="currentColor" viewBox="0 0 24 24">
+                          <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 15h2v-6h-2v6zm0-8h2V7h-2v2z" />
+                        </svg>
+                        {getTranslation(language, 'certificates.viewCertificate')}
+                      </button>
+                    )}
                   </div>
                 </div>
               ))}
@@ -453,27 +436,6 @@ const Certificates = () => {
         ))}
       </div>
     </section>
-  );
-};
-
-// Fallback image component
-const CertificateImage = ({ image, title }) => {
-  const [imgError, setImgError] = useState(false);
-
-  if (imgError) {
-    return (
-      <div className="w-full h-48 flex items-center justify-center bg-gray-700 rounded-lg">
-        <span className="text-white text-center px-2 text-sm font-semibold opacity-80">{title}</span>
-      </div>
-    );
-  }
-  return (
-    <img
-      src={image}
-      alt={title}
-      className="w-full h-48 object-cover rounded-lg"
-      onError={() => setImgError(true)}
-    />
   );
 };
 

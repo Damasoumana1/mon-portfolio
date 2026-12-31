@@ -3,7 +3,10 @@ import Hero from './components/Hero';
 import Footer from './components/Footer';
 import { ThemeProvider } from './contexts/ThemeContext';
 import { LanguageProvider } from './contexts/LanguageContext';
-import { useEffect, lazy, Suspense } from 'react';
+import { useEffect, useState, lazy, Suspense } from 'react';
+import { LazyMotion, MotionConfig, domAnimation } from 'framer-motion';
+import ConsentBanner from './components/ConsentBanner';
+import { applyStoredConsent, getConsent } from './utils/consent';
 import { useLanguage } from './contexts/LanguageContext';
 import { getTranslation } from './translations/translations';
 
@@ -41,6 +44,9 @@ const LoadingFallback = () => (
 
 function AppContent() {
   const { language } = useLanguage();
+  const [showConsent, setShowConsent] = useState(() => !getConsent());
+
+  useEffect(applyStoredConsent, []);
 
   useEffect(() => {
     // Mettre à jour le titre de la page selon la langue
@@ -51,16 +57,19 @@ function AppContent() {
   return (
     <div className="min-h-screen overflow-x-hidden" style={{ backgroundColor: 'var(--bg-primary)', color: 'var(--text-primary)' }}>
       <Navbar />
-      <Hero />
-      <Suspense key={language} fallback={<LoadingFallback />}>
-        <About />
-        <Formation />
-        <Skills />
-        <Projects />
-        <Certificates />
-        <Contact />
-      </Suspense>
-      <Footer />
+      <main>  
+        <Hero />
+        <Suspense fallback={<LoadingFallback />}>
+          <About />
+          <Formation />
+          <Skills />
+          <Projects />
+          <Certificates />
+          <Contact />
+        </Suspense>
+      </main>
+      <Footer onManageCookies={() => setShowConsent(true)} />
+      {showConsent && <ConsentBanner onClose={() => setShowConsent(false)} />}
     </div>
   );
 }
@@ -69,7 +78,11 @@ function App() {
   return (
     <LanguageProvider>
       <ThemeProvider>
-        <AppContent />
+        <LazyMotion features={domAnimation} strict>
+          <MotionConfig reducedMotion="user">
+            <AppContent />
+          </MotionConfig>
+        </LazyMotion>
       </ThemeProvider>
     </LanguageProvider>
   );

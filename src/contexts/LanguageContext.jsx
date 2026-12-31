@@ -13,13 +13,15 @@ export const useLanguage = () => {
 
 export const LanguageProvider = ({ children }) => {
     const [language, setLanguage] = useState(() => {
-        // Récupérer la langue sauvegardée ou utiliser l'anglais par défaut
-        return localStorage.getItem('portfolio-language') || 'en';
+        // Langue sauvegardée, sinon celle du navigateur (français ou anglais)
+        return localStorage.getItem('portfolio-language')
+            || (navigator.language?.toLowerCase().startsWith('fr') ? 'fr' : 'en');
     });
 
     useEffect(() => {
         // Sauvegarder la langue dans localStorage
         localStorage.setItem('portfolio-language', language);
+        document.documentElement.lang = language;
     }, [language]);
 
     const toggleLanguage = () => {
